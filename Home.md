@@ -1,7 +1,8 @@
 # Welcome to the KisosvetV2 wiki!
 
 
-[https://github.com/alicepergatta/KisosvetV2/wiki/About](About)
+[https://github.com/alicepergatta/KisosvetV2/wiki/About] (About)
+
 FAQ
 Schematic
 Photos
