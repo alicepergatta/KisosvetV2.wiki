@@ -9,9 +9,10 @@ Those circuitry let you be confident in image and video quality, without flicker
 
 Long time ago in far-far country called Ukraine i was sitting and thinking about making some videolight for shooting video to my Youtube channel, and i made Kisosvet version 1.
 
-It has linear current regulation by using two big mosfet(with reserve) and simple voltage divider at mosfet gate.
-Upper arm of voltage divider was a potentiometer.
-There were two 10W LED's(WW + NW), and simple cirucitry including diode isolation of gate voltage dividers, and fan control circuit by NTC resistor.
+It has linear current regulation by using two big n-channel mosfets(with reserve) and simple voltage dividers at mosfet gates.
+Upper arm of voltage divider is a potentiometer.
+Gate voltage changes by changing voltage divider ratio...simply by rotating potentiometer knob)
+There were two 10W LED's(WW + NW), and simple cirucitry including diode isolation of gate voltage dividers, and fan control circuit with NTC resistor as temperature sensor.
 It was enough good...but not perfect
 Once upon a time i connected Kisosvet V1 to 19V notebook PSU...and potentiometers knobs were set to maximum...
 LED's were corrupted by overvoltage(
