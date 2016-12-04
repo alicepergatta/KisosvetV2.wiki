@@ -22,3 +22,60 @@ Control circuitry, which i made in Kisosvet suitable for any DC-DC converters wi
 
 **A**: I prefear 10W 12V LED's, 4 pieces placed in chess order(like subpixels). This allows me to use lithium battery pack and typical ATX PSU. Also, i made a 10W PM circuit(see schematic) based on cheap step-down converter.
 Despite it's cheapness - it's enough powerfull for 10W LED)
+
+### Hardware question
+
+**Q**: Tell me a part list for making Kisosvet V2 in typical(your) configuration?
+
+**A**: You will need a:
+- MP1584 step-down board 4 pcs.
+- N-channel mosfets logic level, for example IRLML0060
+- BC547 NPN-BJT 4 pcs.
+- 10W 12V LED's 4 pcs.
+- Ceramic capacitor(10V):0,1 uf, 1 uf, 10 uf
+- Resistors, see chematic
+- Heatsink and fan
+- Thermal grease
+- STM32F103C8T6 board
+- ESP8266 ESP-12 board
+- Wires, flux, solder, heatshrink etc.
+- Linear regilators or step-down boards
+- TP4056 board
+- Litle li-ion battery for "waking up"
+- Materials for case
+- Screws, nuts.
+
+You can get all materials from aliexpress\ebay\gearbest, some materials better and easier to get from local hardware store.
+Or from own supplies)
+Also you need tools like ST-link V2, USB-TTL converter, soldering iron, multimeter, oscillosope(if you wish measure something else), taps, drill bits, drill, dremel-like rotary tool, sandpaper.
+
+**Q**: I'm using different power module or different anything, and in my opinion your low-pass filter component values are incorrect or i want to use different values.
+What can i do?
+
+**A**: See schematic, in PM schmetic page ther is a note with formulas you need.
+Also, you can google online calculators.
+
+**Q**: I want to build a typical Kisosvet V2, what heatsink you can recomend?
+
+**A**: I used old CPU coolers(without heat pipes), they compact enough and have big flatness(instead of present-day coolers).So LED's are mounted on flatness, which earlier was contacted with CPU.
+Don't forget to clean and lubricate fan!
+
+**Q**: Where should i place temperature sensor?
+
+**A**: Not in your butt, obviously. Near LED's, maximum closely.
+
+**Q**: How should i make ground wiring?
+
+**A**: Star grounding
+
+
+### Software
+
+
+
+### Android application
+
+**Q**:When it will be availible?
+
+**A**: Коли рак на горі свисне, а так то when i will write networking code for ESP8266 and make normal CLI for UART, and my personal Android-developer-chan will get API.
+
