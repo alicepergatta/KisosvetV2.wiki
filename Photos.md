@@ -7,7 +7,7 @@ Currently here are photos of Kisosvet V2 prototype and old Kisosvet V1
 
 
 
-
+![Testing](https://farm6.staticflickr.com/5561/30613947910_4a487f1337_o_d.jpg)
 ![Debug set-up](https://pp.vk.me/c836420/v836420047/dd86/4QwxSJgyMN0.jpg)
 ![Mounted at kitchen, rear](https://github.com/alicepergatta/KisosvetV2/blob/master/Photos/prototype/Prototype%20wih%20bradboard.jpg)
 
