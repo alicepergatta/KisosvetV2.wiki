@@ -10,3 +10,11 @@
 ![Screw mount module](https://github.com/alicepergatta/KisosvetV2/blob/master/Photos/prototype/screw%20mount.jpg)
 
 ***
+
+## Kisosvet V1 photos
+
+![Top view](https://pp.vk.me/c631516/v631516061/13a73/8sX1T38NS-k.jpg)
+![Control knobs, screw mount](https://pp.vk.me/c631516/v631516061/13a69/4MjeZFd4ojA.jpg)
+![Front, mounted on tripod](https://pp.vk.me/c631516/v631516061/13a5f/s3SKcdVbTvc.jpg)
+![Handle ](https://pp.vk.me/c631516/v631516061/13a4b/LhNo64Bhxsk.jpg)
+![Turned on](https://pp.vk.me/c631516/v631516061/13a41/ojuzy63qDm4.jpg)
