@@ -2,7 +2,7 @@
 
 KisosvetV2 is smart LED-light for shoting photo, video, and comfort illumination in home)
 By using efficient PWM regulation and STM32-based control circuitry it gives flexibility and functionality.
-Instead of usual phto\video lights, Kisosvet has unique power modules circuitry, in which brightness controlled by PWM signal, and logic-level signal for enabling PM.
+Instead of usual photo\video lights, Kisosvet has unique power modules circuitry, in which brightness controlled by PWM signal, and logic-level signal for enabling PM.
 Those circuitry let you be confident in image and video quality, without flickering.
 
 ### Short coolstory of Kisosvet
