@@ -17,4 +17,4 @@ Networking functionality provided by ESP8266, it connects with STM32 through USA
 **DS18B20** sends temperature to STM32, for fan control and overheat protection.Fan gets PWM signal for speed control.
 **TP4056** charges internal backup battery, which used for waking up Kisosbet.
 
-There is also encoders, buttons - for manual control, and status LED's.
+There is also encoders, buttons and status LED's - for manual control.
