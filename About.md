@@ -21,7 +21,7 @@ I decided to develop new Kisosvet, without those shortcomings.
 
 **So i developed Kisosvet V2**
 ![Selfie with prototype](https://pp.vk.me/c837528/v837528061/6e18/Av2EDh5ELE0.jpg)
- **       Selfie with prototype**
+**       Selfie with prototype**
 
 ## Main functionality:
 
