@@ -3,17 +3,29 @@
 ### Glossary
 
 **LED** - Lighting-emitting diode
+
 **PM** - Power module(DC-DC converter + low-pass filter based control cirucit)
+
 **CLI** - command-line interface
+
 **LDO** - low-dropout(LDO regulator)
+
 **NW** - neutral white(LED)
+
 **WW** - warm white(LED)
+
 **CW** - cold white(LED)
+
 **PSU** - power supply unit
+
 **PWM** - pulse width modulation
+
 **NPN-BJT** - NPN bipolar junction transistor
+
 **step-down** - DC-DC converter type wich lowers voltage (aka buck-converter)
+
 **step-up** - DC-DC converter type wich increases voltage (aka boost-converter)
+
 **SEPIC** - DC-DC converter type which can work as step-up and step-up converter, output voltage is stable independently of input voltage(it can be lower either higher of voltage we need)
 
 
