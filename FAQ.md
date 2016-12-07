@@ -33,7 +33,8 @@
 
 **Q**: Can i build own Kisosvet but with different LED's and PM's?
 
-**A**: Yes! You just need to add variables for new LED's\PM's, and if your LED's are less or more powerful - you need to change PM's circuitry(replace DC-DC converter for diffrent type or power)
+**A**: Yes! You just need to reconfigure hardware initialization(manually or in STM32CubeMX) add variables for new LED's\PM's, and if your LED's are less or more powerful - you need to change PM's circuitry(replace DC-DC converter for different type, or maximum power)
+If you want much bigger LED quantity - you need more powerful microcontrollers, with more timers and more pins.
 
 **Q**: Which DC-DC type converters can be used for PM's?
 
@@ -80,7 +81,7 @@ Also you need tools like ST-link V2, USB-TTL converter, soldering iron, multimet
 **Q**: I'm using different power module or different anything, and in my opinion your low-pass filter component values are incorrect or i want to use different values.
 What can i do?
 
-**A**: See schematic, in PM schmetic page ther is a note with formulas you need.
+**A**: See schematic, in PM schematic page there is a note with formulas you need.
 Also, you can google online calculators.
 
 **Q**: I want to build a typical Kisosvet V2, what heatsink you can recomend?
