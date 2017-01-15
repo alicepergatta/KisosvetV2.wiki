@@ -15,7 +15,7 @@ Gate voltage changes by changing voltage divider ratio...simply by rotating pote
 There were two 10W LED's(WW + NW), and simple cirucitry including diode isolation of gate voltage dividers, and fan control circuit with NTC resistor as temperature sensor.
 It was enough good...but not perfect
 Once upon a time i connected Kisosvet V1 to 19V notebook PSU...and potentiometers knobs were set to maximum...
-LED's were corrupted by overvoltage(
+LED's were corrupted by overcurrent(
 
 I decided to develop new Kisosvet, without those shortcomings.
 
@@ -51,7 +51,7 @@ Of course for using microcontroller)
 Most microcontrollers can give only PWM signal, DAC availble only on more expensive chips.
 So...output voltage must be controlled by PWM signal.
 Solution came to me from my previous project - shunt voltage in negative feedback voltage divider, by some transistor with linear transfer characteristic.
-I made a circuit witch BC547 NPN-BJT, and modified step-down board(removed few resistors).
+I made a circuit with BC547 NPN-BJT as a voltage follower, and modified step-down board(removed few resistors).
 Two-stage Low-pass filter converts PWM signal into DC voltage, then DC voltage comes to BC547 base, by this transistor opens proportionally to PWM value)
 
 But, i needed 16-bit PWM to satisfate my perfectionism. Typical atmega328 microcontroller(used in Arduino boards) has only two 16-bit channels, of course with low frequncy.I decided to use STM32.
