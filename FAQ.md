@@ -43,13 +43,13 @@ Almost all DC-DC converters have same negative feedback voltage control.
 Control circuitry, which i made in Kisosvet suitable for any DC-DC converters with negative feedback voltage control)
 (maybe you will need rewrite PWM values calculation, it can be inverted)
 
-**Q**: Which LED types can i use?
+**Q**: Which LED types can I use?
 
 **A**: Any) It depends on power modules circuitry(DC-DC converter type), and cooling possibilities(heatsink, fan, and thermal grease).
 
 **Q**: How can you describe a typical Kisosvet build configuration?
 
-**A**: I prefear 10W 12V LED's, 4 pieces placed in chess order(like subpixels). This allows me to use lithium battery pack and typical ATX PSU. Also, i made a 10W PM circuit(see schematic) based on cheap step-down converter.
+**A**: I prefer 10W 12V LED's, 4 pieces placed in chess order(like subpixels). This allows me to use lithium battery pack and typical ATX PSU. Also, i made a 10W PM circuit(see schematic) based on cheap step-down converter.
 Despite it's cheapness - it's enough powerfull for 10W LED)
 
 ### Hardware question
