@@ -18,3 +18,13 @@ Networking functionality provided by ESP8266, it connects with STM32 through USA
 **TP4056** charges internal backup battery, which used for waking up Kisosbet.
 
 There is also encoders, buttons and status LED's - for manual control.
+
+## Power Modules
+
+![Power Module](https://github.com/alicepergatta/KisosvetV2/blob/master/png-schematic/Power%20Module.png)
+
+**Power Module** consists of DC-DC converter and control circuitry.
+**DC-DC** converter can be buck, boost, or even SEPIC - almost 100% of them use negative feedback to control output voltage.
+**IC's** usually have **FB** pin, which connected to output voltage divider, so by changing voltage on that pin - we can change output voltage.
+Digital resistors are not cheapest and accessible solution, so i developed circuit which based on low-pass filter and voltage follower: low-pass filter transforms PWM signal into DC voltage with amplitude proportional to PWM duty-cycle, and this DC voltage goes to NPN-BJT which opens and shunts **FB** pin voltage to ground.
+I used **NPN-BJT** because of linear transfer characteristic and accessibility)
