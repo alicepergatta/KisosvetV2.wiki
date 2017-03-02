@@ -96,7 +96,7 @@ Otherwise, you will get error description.
 
 **fanstate** - on or off
 
-**fanpwm** - on or off
+**fanpwm** - PWM value which controls RPM
 
 Availible **fanstate** values:
 
@@ -130,3 +130,31 @@ Syntax example:
 **Command reply:** if all values are correct, command execute requested action and answer is FAN has turned ON(OFF).
 Otherwise, you will get error description.
 
+### statleds - control status LED's
+    statleds lednum ledstate
+
+**statleds** - command itself
+
+**lednum** - status LED number
+
+**ledstate** - on or off
+
+Availible **lednum** values:
+
+* number - number which corresponds to existing led
+
+Availible **ledstate** values:
+
+* 1 - turn on
+
+* 0 - turn off
+
+**Warning**: You cant skip previous arguments, you need to keep argument placing.
+
+Syntax example:
+
+`statleds 1 1` - turn led #1 on
+
+`statleds 1 0` - turn led #1 off
+
+**Command reply:** currently command does'nt have reply
