@@ -5,7 +5,7 @@ Commands and their syntax are placed in this page.
 ## Parameters control Commands
 
 ### LED - change LED's parameters
-    `LED lednum ledstate ledpwmvalue`
+    LED lednum ledstate ledpwmvalue
 
 **LED** - command itself
 
